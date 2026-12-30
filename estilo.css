@@ -78,3 +78,12 @@ dialog.bo>header{position:sticky!important;top:0!important;background:#ebead5;bo
 @media(min-width:1280px) and (max-width:1439px){#header ul{gap:14px!important}#header .lg\:gap-8{gap:16px!important}#header li button{font-size:12.5px!important}#header input{min-width:0;width:100%}#header :has(>input){max-width:170px}}
 @media(max-width:1023px) and (max-height:700px){.edx{font-size:13.5px;line-height:1.25;padding:9px 11px 10px;bottom:12px}.edx p{margin-top:4px}.edf b{font-size:15.5px}.edf{padding-right:70px}.sello{width:76px;height:76px;font-size:14px;top:-44px}.k-ve .sello{font-size:9.5px}.edi h2{font-size:38px;top:12px}.k-na .edx p:nth-of-type(2){display:none}.reloj{font-size:26px}.edj{padding:8px 14px;margin-top:7px}}
 @media(max-width:345px),(min-width:1280px) and (max-width:1359px){#header img[alt="Location Icon"]{display:none!important}}
+
+/* carrusel */
+.cars{max-width:none!important}.carf{min-height:0;width:max-content!important}.carf>div:first-child,.carf>.swiper{zoom:var(--k,1)}.carf>.swiper{flex:0 0 659px;width:659px!important}.carf>div:last-child{flex:0 0 659px;width:659px!important;zoom:var(--kt,1)}
+.carm .swiper-slide>span{aspect-ratio:4/3!important}.carm .swiper-slide>span>img{object-position:38% 50%}.carm .tres img{height:44%}.swiper:focus-visible{outline:4px solid #000;outline-offset:4px}@media(min-width:600px) and (max-width:1023px){.carm .swiper-slide>span{aspect-ratio:2/1!important}.carm .tres img{height:62%}}
+
+.edpin{transition:opacity .25s,transform .25s}.edpin.ido{opacity:0;transform:translateY(30px);pointer-events:none}
+@media(min-width:1024px){.edpin{display:flex;align-items:center;width:auto;top:calc(var(--b) + 5px);bottom:auto;right:130px;z-index:60}.edpin img{width:72px}.edpin span{position:static;transform:rotate(-3deg);width:auto;font-size:15px;padding:7px 12px;margin-left:-8px;white-space:nowrap}.edpin:hover span{background:#f00;color:#fff}}
+@media(min-width:1600px){.edpin{right:190px}}
+@media(max-width:599px){.carm .tres img{width:46%;height:auto}.carm .tres img:nth-child(3){display:none}}
