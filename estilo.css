@@ -91,3 +91,5 @@ dialog.bo>header{position:sticky!important;top:0!important;background:#ebead5;bo
 /* cuadros reales */
 .edst .edv{position:absolute;inset:0;width:100%!important;height:100%!important}.edp.real .edc{display:none}.k-ro .edv{opacity:0;transition:opacity .15s}.k-ro.ya .edv{opacity:1}.edia{font-size:.8em;margin-top:8px!important;padding-top:7px;border-top:2px solid #000}.edp.k-ro.real .edc{display:block}.edp.k-ro.real.ya .edc{display:none}
 @media(max-width:1023px) and (max-height:600px){.k-ro .edx p:nth-of-type(2){display:none}.k-ro .edf span{white-space:nowrap;letter-spacing:-.02em}}
+
+html{color-scheme:light!important}body,#sitio,dialog,#jfp,#ped,#bus,#mov{color:#000}body{color:#000!important}#jfp input,#ped input,#bus input,#sitio input{color:#000}
